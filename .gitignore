@@ -1,0 +1,28 @@
+#Byte-compiled / optimized
+_pycache_
+*.py[cod]
+*$py.class
+
+#virtual environments
+venv/
+.env
+.env.*
+#streamlit local secrets
+.streamlit/secrets.toml
+#Distribution/packaging
+build/
+dist/
+*.egg-info/
+#os files
+.DS_Store
+Thumbs.db 
+#ide/editor
+.vscode/
+.idea/
+#logs
+*.log 
+#jupyter
+.ipynb_checkpoints/
+#large data/artifacts
+*.pkl
+*.npy
